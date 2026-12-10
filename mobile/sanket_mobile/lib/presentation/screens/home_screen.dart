@@ -2,8 +2,10 @@ import 'package:flutter/material.dart';
 
 import '../../core/session.dart';
 import '../../l10n/locale_scope.dart';
+import '../../l10n/strings.dart';
 import '../../runtime/session_controller.dart';
 import '../theme.dart';
+import 'assistant_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({
@@ -61,6 +63,14 @@ class HomeScreen extends StatelessWidget {
           _SessionCard(onStart: onStart),
           const SizedBox(height: 12),
           _TourCard(onStartTour: onStartTour),
+          const SizedBox(height: 12),
+          OutlinedButton.icon(
+            icon: const Icon(Icons.chat_bubble_outline_rounded),
+            label: Text(s(T.assistant)),
+            onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
+              builder: (_) => const AssistantScreen(),
+            )),
+          ),
           const SizedBox(height: 30),
           Text(
             bn ? 'আপনার পর্যবেক্ষণ' : 'Your observations',
@@ -265,8 +275,8 @@ class _TourCard extends StatelessWidget {
                 children: [
                   Text(
                     bn ? 'পূর্ণ ডেমো ট্যুর' : 'Full demo tour',
-                    style:
-                        const TextStyle(fontSize: 16, fontWeight: FontWeight.w800),
+                    style: const TextStyle(
+                        fontSize: 16, fontWeight: FontWeight.w800),
                   ),
                   const SizedBox(height: 2),
                   Text(

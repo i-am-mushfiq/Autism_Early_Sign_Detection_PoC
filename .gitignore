@@ -5,8 +5,15 @@
 !/.gitignore
 !/README.md
 !/CLAUDE.md
+!/backend/
 !/mobile/
 /mobile/*
 !/mobile/sanket_mobile/
 
 /mobile/sanket_mobile/test-*.txt
+
+**/.env
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+/backend/data/

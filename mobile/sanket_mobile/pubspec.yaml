@@ -33,6 +33,10 @@ dependencies:
   shared_preferences: ^2.2.3
   camera: 0.10.5+9
   permission_handler: ^11.3.1
+  http: ^1.2.1
+  url_launcher: ^6.3.0
+  # Keep the existing AGP 8.6.1 toolchain; newer platform releases need AGP 8.9.1.
+  url_launcher_android: 6.3.14
 
 
   # The following adds the Cupertino Icons font to your application.
@@ -42,6 +46,8 @@ dependencies:
   google_mlkit_pose_detection: 0.14.0
 
 dev_dependencies:
+  integration_test:
+    sdk: flutter
   flutter_test:
     sdk: flutter
   fake_async: ^1.3.1
