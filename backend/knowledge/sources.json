@@ -1,0 +1,52 @@
+[
+  {
+    "document_id": "cdc-adhd-about", "title": "ADHD in Children",
+    "url": "https://www.cdc.gov/adhd/about/index.html", "publisher": "CDC",
+    "published": "2024-05-15", "updated": "2026-10-21", "language": "en", "age_group": "General childhood; not toddler diagnostic guidance",
+    "reviewed": true, "reviewed_on": "2026-12-10",
+    "permission": "CDC-authored public-domain text only; exclude images and third-party materials. https://www.cdc.gov/other/agencymaterials.html",
+    "scope": "General definition and professional assessment only. Treatment content is excluded from assistant recommendations by system policy."
+  },
+  {
+    "document_id": "cdc-18-months", "title": "Milestones by 18 Months",
+    "url": "https://www.cdc.gov/act-early/milestones/18-months.html", "publisher": "CDC",
+    "published": "2025-09-04", "updated": "2026-05-16", "language": "en", "age_group": "18 months", "reviewed": true, "reviewed_on": "2026-12-10",
+    "permission": "CDC-authored public-domain text only; https://www.cdc.gov/other/agencymaterials.html",
+    "scope": "Developmental observations, everyday activities and preparing professional discussions; not diagnostic criteria."
+  },
+  {
+    "document_id": "cdc-24-months", "title": "Milestones by 2 Years",
+    "url": "https://www.cdc.gov/act-early/milestones/2-years.html", "publisher": "CDC",
+    "published": "2025-09-04", "updated": "2026-05-16", "language": "en", "age_group": "24 months", "reviewed": true, "reviewed_on": "2026-12-10",
+    "permission": "CDC-authored public-domain text only; https://www.cdc.gov/other/agencymaterials.html",
+    "scope": "Developmental observations, everyday activities and preparing professional discussions; not diagnostic criteria."
+  },
+  {
+    "document_id": "cdc-30-months", "title": "Milestones by 30 Months",
+    "url": "https://www.cdc.gov/act-early/milestones/30-months.html", "publisher": "CDC",
+    "published": "2025-09-04", "updated": "2026-05-16", "language": "en", "age_group": "30 months", "reviewed": true, "reviewed_on": "2026-12-10",
+    "permission": "CDC-authored public-domain text only; https://www.cdc.gov/other/agencymaterials.html",
+    "scope": "Developmental observations, everyday activities and preparing professional discussions; not diagnostic criteria."
+  },
+  {
+    "document_id": "cdc-36-months", "title": "Milestones by 3 Years",
+    "url": "https://www.cdc.gov/act-early/milestones/3-years.html", "publisher": "CDC",
+    "published": "2025-09-04", "updated": "2026-05-16", "language": "en", "age_group": "36 months", "reviewed": true, "reviewed_on": "2026-12-10",
+    "permission": "CDC-authored public-domain text only; https://www.cdc.gov/other/agencymaterials.html",
+    "scope": "Developmental observations, everyday activities and preparing professional discussions; not diagnostic criteria."
+  },
+  {
+    "document_id": "sanket-readme", "title": "Sanket: early developmental signals, not diagnoses",
+    "url": "https://github.com/irfanAbir1231/Autism_Early_Sign_Detection_PoC/blob/v1.1.1/README.md",
+    "publisher": "Sanket project", "updated": null, "language": "en", "age_group": "18–36 months",
+    "reviewed": true, "reviewed_on": "2026-12-10", "path": "backend/knowledge/project/readme-v1.1.1.md", "permission": "Project documentation, authorized by repository owner. Snapshot matches the pinned v1.1.1 source URL.",
+    "scope": "App purpose, activities, privacy and limitations."
+  },
+  {
+    "document_id": "sanket-measurement", "title": "Sanket measurement pipeline (prototype)",
+    "url": "https://github.com/irfanAbir1231/Autism_Early_Sign_Detection_PoC/blob/v1.1.1/mobile/sanket_mobile/MEASUREMENT.md",
+    "publisher": "Sanket project", "updated": null, "language": "en", "age_group": "18–36 months",
+    "reviewed": true, "reviewed_on": "2026-12-10", "path": "mobile/sanket_mobile/MEASUREMENT.md", "permission": "Project documentation, authorized by repository owner.",
+    "scope": "Quality gates, four result states and unvalidated prototype limitations. Never derive ADHD scores."
+  }
+]

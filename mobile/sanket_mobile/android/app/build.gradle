@@ -24,6 +24,9 @@ if (flutterVersionName == null) {
 }
 
 def releaseKeyProperties = new Properties()
+def localPhoneBuild = (project.findProperty("dart-defines") ?: "").split(",").any {
+    new String(java.util.Base64.decoder.decode(it), "UTF-8") == "SANKET_LOCAL_PHONE=true"
+}
 def releaseKeyFile = rootProject.file("key.properties")
 if (releaseKeyFile.exists()) {
     releaseKeyFile.withInputStream { releaseKeyProperties.load(it) }
@@ -47,6 +50,7 @@ android {
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId = "com.sanket.sanket_mobile"
+        manifestPlaceholders.sanketAppLabel = "Sanket"
         // You can update the following values to match your application needs.
         // For more information, see: https://docs.flutter.dev/deployment/android#reviewing-the-gradle-build-configuration.
         minSdk = flutter.minSdkVersion
@@ -67,6 +71,12 @@ android {
     }
 
     buildTypes {
+        debug {
+            if (localPhoneBuild) {
+                applicationIdSuffix ".local"
+                manifestPlaceholders.sanketAppLabel = "Sanket Local"
+            }
+        }
         release {
             // Distribution builds use a private release key, never the debug key.
             if (releaseKeyFile.exists()) {

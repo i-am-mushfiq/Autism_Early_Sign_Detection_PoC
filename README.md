@@ -28,3 +28,9 @@ flutter test
 flutter build apk --release --target-platform android-arm,android-arm64
 ```
 Requires Flutter 3.22.3 and JDK 17.
+
+## Caregiver AI assistant
+
+The home screen's **Assistant** opens a separate, consent-gated English/Bangla educational chat. It uses server-side Gemini generation and embeddings with a curated persistent **Qdrant** knowledge collection; no child profiles, recordings or activity history are attached. Local Qdrant runs through Docker Compose; Qdrant Cloud is configurable. Chat is ephemeral. The existing observation pipeline and four result states are unchanged.
+
+See [backend setup, API, privacy, knowledge refresh and tests](backend/README.md). Deployment requires backend-only Gemini credentials, a seeded index, HTTPS and a privately provisioned caregiver access token. Configure Flutter with the public `ASSISTANT_BASE_URL` build flag. Without those services, the UI reports that the assistant is unavailable; it does not substitute mock answers.

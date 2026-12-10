@@ -4,6 +4,55 @@
 /// verifies both use the same `{placeholders}`. Widgets never hardcode copy;
 /// they call `context.s(T.key)` (see locale_scope.dart).
 enum T {
+  assistant('Assistant', 'সহায়ক'),
+  assistantNotice(
+      'AI educational support for caregivers of children aged 18–36 months. Not diagnosis or treatment advice.',
+      '১৮–৩৬ মাস বয়সী শিশুর যত্নদাতাদের জন্য কৃত্রিম বুদ্ধিমত্তাভিত্তিক শিক্ষামূলক সহায়তা। রোগনির্ণয় বা চিকিৎসার পরামর্শ নয়।'),
+  assistantPrivacy(
+      'Your messages and up to six recent chat messages will be sent to the Sanket backend and Google Gemini. Child profiles, recordings and activity history are not attached. Avoid names and identifying details. Chat and access tokens stay in memory and are cleared when you leave or clear chat. The backend does not save chat; Google processing and retention depend on the operator’s Gemini service terms. Declining does not affect other features.',
+      'আপনার বার্তা ও সাম্প্রতিক সর্বোচ্চ ছয়টি বার্তা সংকেত সার্ভার এবং গুগল জেমিনিতে পাঠানো হবে। শিশুর প্রোফাইল, রেকর্ডিং বা কার্যক্রমের ইতিহাস যুক্ত হয় না। নাম ও পরিচয়মূলক তথ্য এড়িয়ে চলুন। চ্যাট ও প্রবেশ টোকেন শুধু মেমরিতে থাকে; বের হলে বা চ্যাট মুছলে সেগুলো মুছে যায়। সার্ভার চ্যাট সংরক্ষণ করে না; গুগলের প্রক্রিয়াকরণ ও সংরক্ষণ সেবাদাতার চুক্তির ওপর নির্ভর করে। অসম্মতি অন্য সুবিধায় প্রভাব ফেলে না।'),
+  assistantAgree('I agree to cloud chat', 'ক্লাউড চ্যাটে সম্মতি দিচ্ছি'),
+  assistantDecline('Not now', 'এখন নয়'),
+  assistantToken('Caregiver access token', 'যত্নদাতার প্রবেশ টোকেন'),
+  assistantTokenHelp(
+      'Enter the private token provided by your Sanket service operator. It is not a Gemini API key.',
+      'সংকেত সেবাদাতার দেওয়া ব্যক্তিগত প্রবেশ টোকেন দিন। এটি জেমিনি সেবার গোপন চাবি নয়।'),
+  assistantQuestion('Ask a question', 'একটি প্রশ্ন করুন'),
+  assistantSend('Send', 'পাঠান'),
+  assistantClear('Clear chat and withdraw consent',
+      'চ্যাট মুছুন ও সম্মতি প্রত্যাহার করুন'),
+  assistantThinking('Preparing an answer…', 'উত্তর তৈরি হচ্ছে…'),
+  assistantSources('Sources', 'তথ্যসূত্র'),
+  assistantAttribution(
+      'Source: CDC. Links and materials do not imply endorsement by CDC or the United States Government.',
+      'তথ্যসূত্র: সিডিসি। তথ্য ও লিংক সিডিসি বা যুক্তরাষ্ট্র সরকারের অনুমোদন বোঝায় না।'),
+  assistantAppQuestion(
+      'What can this app tell me?', 'এই অ্যাপ আমাকে কী জানাতে পারে?'),
+  assistantObservationsQuestion(
+      'How can I organize observations for a professional?',
+      'পেশাজীবীর জন্য পর্যবেক্ষণগুলো কীভাবে গুছিয়ে রাখব?'),
+  assistantAdhdQuestion('What is ADHD?', 'এডিএইচডি কী?'),
+  assistantOffline(
+      'Could not connect. Check your internet connection and try again.',
+      'সংযোগ করা যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।'),
+  assistantTimeout('The request took too long. Please try again.',
+      'উত্তর পেতে বেশি সময় লাগছে। আবার চেষ্টা করুন।'),
+  assistantQuota('Too many requests. Please wait a minute before retrying.',
+      'অনেক অনুরোধ এসেছে। আবার চেষ্টা করার আগে এক মিনিট অপেক্ষা করুন।'),
+  assistantUnavailable('The assistant is unavailable. Please try again later.',
+      'সহায়ক এখন অনুপলব্ধ। পরে আবার চেষ্টা করুন।'),
+  assistantUnauthorized(
+      'Access token was not accepted. Clear chat and enter a valid token from your service operator.',
+      'প্রবেশ টোকেন গ্রহণ করা হয়নি। চ্যাট মুছে সেবাদাতার দেওয়া বৈধ টোকেন দিন।'),
+  assistantNotConfigured(
+      'The assistant service has not been configured by the app operator.',
+      'অ্যাপ সেবাদাতা এখনো সহায়ক সেবা চালু করেননি।'),
+  assistantNoEvidence(
+      'Not enough reliable evidence', 'পর্যাপ্ত নির্ভরযোগ্য তথ্য নেই'),
+  assistantYou('You', 'আপনি'),
+  assistantLinkError(
+      'Could not open this source.', 'এই তথ্যসূত্র খোলা যায়নি।'),
+  assistantRequestId('Request reference: {id}', 'অনুরোধের পরিচিতি: {id}'),
   // ── General ──────────────────────────────────────────────────────────
   appName('Sanket', 'সংকেত'),
   tagline('Early developmental signals,\nnot diagnoses.',

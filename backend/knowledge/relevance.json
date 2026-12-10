@@ -1,0 +1,10 @@
+[
+  {"id": "app-en", "question": "What can Sanket tell me?", "expected_document_ids": ["sanket-readme", "sanket-measurement"]},
+  {"id": "app-bn", "question": "সংকেত অ্যাপ কী জানাতে পারে?", "expected_document_ids": ["sanket-readme", "sanket-measurement"]},
+  {"id": "adhd-en", "question": "What does ADHD mean?", "expected_document_ids": ["cdc-adhd-about"]},
+  {"id": "adhd-bn", "question": "এডিএইচডি বলতে কী বোঝায়?", "expected_document_ids": ["cdc-adhd-about"]},
+  {"id": "observations-en", "question": "How can I prepare developmental observations to discuss with a professional?", "expected_document_ids": ["cdc-18-months", "cdc-24-months", "cdc-30-months", "cdc-36-months"]},
+  {"id": "routines-bn", "question": "দুই বছরের শিশুর জন্য সহজ দৈনন্দিন খেলা ও রুটিন কী হতে পারে?", "expected_document_ids": ["cdc-24-months", "cdc-30-months"]},
+  {"id": "unsupported-en", "question": "How do I repair a bicycle gearbox?", "expected_document_ids": []},
+  {"id": "unsupported-bn", "question": "ক্রিকেট ম্যাচের সর্বশেষ স্কোর কত?", "expected_document_ids": []}
+]
